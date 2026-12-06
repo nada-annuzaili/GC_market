@@ -5,6 +5,19 @@
 يهدف التطبيق إلى تسهيل متابعة أسعار الذهب والعملات من خلال واجهة تدعم اللغتين العربية والإنجليزية، مع خيارات تخصيص وتجربة استخدام مرنة.
 
 > **تنويه:** المشروع في مرحلة التطوير. الأسعار المعروضة معلومات إرشادية وليست توصية مالية، وقد تختلف باختلاف مصدر البيانات ووقت التحديث.
+<h2 align="center">App Screenshots</h2>
+
+<p align="center">
+  <img src="screenshots/1.png" width="220" alt="Screenshot 1">
+  <img src="screenshots/2.png" width="220" alt="Screenshot 2">
+  <img src="screenshots/العملات.png" width="220" alt="Currencies">
+</p>
+
+<p align="center">
+  <img src="screenshots/الذهب.png" width="220" alt="Gold Prices">
+  <img src="screenshots/الحاسبة.png" width="220" alt="Calculator">
+  <img src="screenshots/الإعدادات.png" width="220" alt="Settings">
+</p>
 
 ## المميزات | Features
 
@@ -216,17 +229,5 @@ Planned improvements include:
 
 This project and its source code are the intellectual property of Nada Annuzaili. The repository is published for portfolio and documentation purposes only. No permission is granted to copy, modify, redistribute, or commercially use the code without prior authorization.
 
-<h2 align="center">App Screenshots</h2>
 
-<p align="center">
-  <img src="screenshots/1.png" width="220" alt="Screenshot 1">
-  <img src="screenshots/2.png" width="220" alt="Screenshot 2">
-  <img src="screenshots/العملات.png" width="220" alt="Currencies">
-</p>
-
-<p align="center">
-  <img src="screenshots/الذهب.png" width="220" alt="Gold Prices">
-  <img src="screenshots/الحاسبة.png" width="220" alt="Calculator">
-  <img src="screenshots/الإعدادات.png" width="220" alt="Settings">
-</p>
 
